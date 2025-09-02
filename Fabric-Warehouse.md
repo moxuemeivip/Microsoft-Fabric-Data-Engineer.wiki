@@ -42,6 +42,22 @@ Connection from SSMS or other tools by using the conenction string
 <img width="1171" height="383" alt="image" src="https://github.com/user-attachments/assets/5b66b82c-26e7-4c4a-b15d-516a7285cc1c" />
 
 
+Security
+<img width="1155" height="432" alt="image" src="https://github.com/user-attachments/assets/5268fd99-8279-46f6-b5c8-0b530a4d4a9d" />
+
+
+<img width="1197" height="1028" alt="image" src="https://github.com/user-attachments/assets/d1389650-843d-489f-88f9-06d633ea6a26" />
+
+<img width="986" height="352" alt="image" src="https://github.com/user-attachments/assets/86343510-26c6-4ff8-9e02-0c39a916b96e" />
+
+
+<img width="459" height="187" alt="image" src="https://github.com/user-attachments/assets/ba274562-3b19-4c86-9681-a2160add83ea" />
+
+
+-->
+
+<img width="429" height="191" alt="image" src="https://github.com/user-attachments/assets/f1e428d7-2f61-47f5-8adc-efc2c5df57ea" />
+
 
 
 
