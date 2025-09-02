@@ -21,6 +21,15 @@ Connection from SSMS or other tools by using the conenction string
 <img width="632" height="437" alt="image" src="https://github.com/user-attachments/assets/920625b0-620e-4ff5-87ee-0110484e971c" />
 ----------------
 
+ -- Check for trips with negative trip duration
+
+ SELECT COUNT(*) FROM dbo.Trip WHERE TripDurationSeconds < 0;
+
+ -- Remove trips with negative trip duration
+
+ DELETE FROM dbo.Trip WHERE TripDurationSeconds < 0;
+
+
 
 
 
