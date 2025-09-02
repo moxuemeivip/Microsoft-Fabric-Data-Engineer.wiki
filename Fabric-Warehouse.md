@@ -4,3 +4,23 @@ Connection from SSMS or other tools by using the conenction string
 <img width="1205" height="556" alt="image" src="https://github.com/user-attachments/assets/881163c1-2f15-4ab8-b507-e69cde6a8859" />
 
 [Hands on Exercise](https://microsoftlearning.github.io/mslearn-fabric/Instructions/Labs/06b-data-warehouse-query.html)
+
+
+<img width="461" height="396" alt="image" src="https://github.com/user-attachments/assets/60cc4c92-33bd-4588-80f3-eb90a8e257a4" />
+
+<img width="773" height="512" alt="image" src="https://github.com/user-attachments/assets/20d4d4db-3091-4dd4-997e-c3092c6320a4" />
+
+--------------
+<img width="580" height="407" alt="image" src="https://github.com/user-attachments/assets/e81fbab2-9f22-429c-b86b-0fd616373bce" />
+
+<img width="744" height="318" alt="image" src="https://github.com/user-attachments/assets/54fce3fe-1223-44fa-ab6e-698b5022f616" />
+
+--------------
+<img width="564" height="259" alt="image" src="https://github.com/user-attachments/assets/2964b61b-291e-422e-96ea-593fb7a32f22" />
+
+<img width="632" height="437" alt="image" src="https://github.com/user-attachments/assets/920625b0-620e-4ff5-87ee-0110484e971c" />
+----------------
+
+
+
+
