@@ -159,17 +159,11 @@ CROSS JOIN lulutestdepartments d;
 Result with: 10rows x 32rows = 320rows
 
 <img width="336" height="648" alt="image" src="https://github.com/user-attachments/assets/c6940421-9b84-4873-bbe9-e7f096ed8fe2" />
-
-
-
 <img width="330" height="611" alt="image" src="https://github.com/user-attachments/assets/d1b3ccad-c8e3-4e87-969f-868f2ac56d48" />
-
-
-
 <img width="326" height="643" alt="image" src="https://github.com/user-attachments/assets/618017e4-c627-4876-b0a8-a07b760d2db7" />
 
 
-<img width="476" height="122" alt="image" src="https://github.com/user-attachments/assets/1f1a6871-abea-4c62-a9cb-282121aadf82" />
+
 
 
 
