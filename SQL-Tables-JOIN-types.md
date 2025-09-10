@@ -2,10 +2,12 @@ Understandable diagram(From Power BI):
 
 <img width="848" height="362" alt="image" src="https://github.com/user-attachments/assets/a862aabe-440c-4a9a-8aec-a61243e3260e" />
 
-<img width="807" height="158" alt="image" src="https://github.com/user-attachments/assets/0db7696d-afa8-4871-b019-9b0ea779aab4" />
+<img width="531" height="147" alt="image" src="https://github.com/user-attachments/assets/3cb70909-a93a-4c8e-88b3-362eb2fdafd9" />
 
-<img width="631" height="188" alt="image" src="https://github.com/user-attachments/assets/269d50b5-b1eb-4aa2-a631-b05b28a18e0d" />
 
+<img width="540" height="152" alt="image" src="https://github.com/user-attachments/assets/b111dd27-c742-479d-acd6-c42f365b5682" />
+
+<img width="627" height="182" alt="image" src="https://github.com/user-attachments/assets/e0210ffb-6a95-4678-8f95-495698823f8b" />
 
 [tables for merging](https://learn.microsoft.com/en-us/power-query/merge-queries-overview#identify-tables-for-merging)
 
@@ -161,6 +163,62 @@ Result with: 10rows x 32rows = 320rows
 <img width="336" height="648" alt="image" src="https://github.com/user-attachments/assets/c6940421-9b84-4873-bbe9-e7f096ed8fe2" />
 <img width="330" height="611" alt="image" src="https://github.com/user-attachments/assets/d1b3ccad-c8e3-4e87-969f-868f2ac56d48" />
 <img width="326" height="643" alt="image" src="https://github.com/user-attachments/assets/618017e4-c627-4876-b0a8-a07b760d2db7" />
+
+
+***
+
+Question:
+
+Max rows after joining 10 rows x 10 rows(LEFT JOIN)? 100rows
+
+<img width="743" height="220" alt="image" src="https://github.com/user-attachments/assets/e1f8c27e-3240-417c-bd36-a4abcf27148f" />
+
+
+```SQL
+SELECT * FROM lulutestemployees
+```
+<img width="130" height="233" alt="image" src="https://github.com/user-attachments/assets/21f82c94-0713-4e2e-a668-da6f3c13c52b" />
+
+```SQL
+CREATE TABLE dbo.lulutest01departments (
+    emp_id INT,
+    department_name VARCHAR(50)
+);
+
+INSERT INTO lulutest01departments (emp_id, department_name)
+VALUES (2, 'HR'), (2, 'Finance'), (2, 'IT'), (2, 'Marketing'), (2, 'Sales'),
+       (2, 'Legal'), (2, 'Admin'), (2, 'Support'), (2, 'R&D'), (2, 'QA');
+
+--DELETE FROM lulutest01departments;
+
+SELECT * FROM lulutest01departments
+```
+<img width="189" height="213" alt="image" src="https://github.com/user-attachments/assets/a52fd0c9-6f48-4762-9540-fe64ed63dc9b" />
+
+
+```SQL
+SELECT e.id, e.name,d.emp_id, d.department_name
+FROM lulutestemployees e
+LEFT JOIN lulutest01departments d on d.emp_id= e.id;
+```
+<img width="273" height="408" alt="image" src="https://github.com/user-attachments/assets/7073858f-661c-48c0-9179-d09ea648d245" />
+
+
+```SQL
+SELECT e.id, e.name,d.emp_id, d.department_name
+FROM lulutestemployees e
+LEFT JOIN lulutest01departments d 
+on 1 = 1;
+```
+<img width="405" height="635" alt="image" src="https://github.com/user-attachments/assets/d4b42725-1c82-49d3-85a9-fbbb2ca3a027" />
+
+```SQL
+SELECT d.emp_id, d.department_name,e.id, e.name
+FROM lulutestemployees e
+RIGHT JOIN lulutest01departments d 
+on 1 = 1;
+```
+<img width="401" height="633" alt="image" src="https://github.com/user-attachments/assets/74d4e32d-9777-4d4d-b9db-fc58cab5d144" />
 
 
 
