@@ -5,8 +5,6 @@ Understandable diagram(From Power BI):
 <img width="531" height="147" alt="image" src="https://github.com/user-attachments/assets/3cb70909-a93a-4c8e-88b3-362eb2fdafd9" />
 
 
-<img width="540" height="152" alt="image" src="https://github.com/user-attachments/assets/b111dd27-c742-479d-acd6-c42f365b5682" />
-
 <img width="627" height="182" alt="image" src="https://github.com/user-attachments/assets/e0210ffb-6a95-4678-8f95-495698823f8b" />
 
 [tables for merging](https://learn.microsoft.com/en-us/power-query/merge-queries-overview#identify-tables-for-merging)
