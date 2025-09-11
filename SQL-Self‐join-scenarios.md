@@ -287,3 +287,38 @@ ORDER BY Department, FullName;
 
 <img width="735" height="196" alt="image" src="https://github.com/user-attachments/assets/19fb0463-9835-4cd0-bffc-3acb0c5e0618" />
 
+
+***
+In SQL, what is the difference between WHERE and HAVING?
+
+WHERE and HAVING are both used to filter records, but they serve different purposes and are used at different stages of query processing. 
+
+🔹 WHERE Clause
+
+Purpose: Filters rows before any grouping or aggregation.
+
+Used with: SELECT, UPDATE, DELETE.
+
+Cannot be used with aggregate functions like SUM(), AVG(), etc.
+
+
+🔹 HAVING Clause
+
+Purpose: Filters groups after aggregation has been performed.
+
+Used with: GROUP BY.
+
+Can be used with aggregate functions.
+
+<img width="608" height="232" alt="image" src="https://github.com/user-attachments/assets/fd9dfb52-2ffb-4bba-96a1-de6e6f8fcb06" />
+
+
+```SQL
+SELECT Department, COUNT(*) AS employee_count
+FROM lulutestemployees
+GROUP BY Department
+HAVING COUNT(*) > 2;
+```
+<img width="206" height="105" alt="image" src="https://github.com/user-attachments/assets/864edf38-4ed7-41b0-8a63-3931d22702a8" />
+
+
