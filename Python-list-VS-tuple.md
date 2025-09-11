@@ -188,5 +188,5 @@ print(sys.getsizeof((1, 2, 3)))     # tuple size (usually smaller)
 print(timeit.timeit('x=(1,2,3,4,5)', number=10_000_000))  # tuple creation
 print(timeit.timeit('x=[1,2,3,4,5]', number=10_000_000))  # list creation
 ```
-<img width="315" height="120" alt="image" src="https://github.com/user-attachments/assets/6feaf919-2d59-4a3e-828b-7de201c09fd3" />
+<img width="225" height="90" alt="image" src="https://github.com/user-attachments/assets/6feaf919-2d59-4a3e-828b-7de201c09fd3" />
 
