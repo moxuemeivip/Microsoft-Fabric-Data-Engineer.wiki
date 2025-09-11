@@ -327,7 +327,7 @@ print(result)
 resultunstack = df.groupby(['Region', 'Product'])['Sales'].sum().unstack()
 print(resultunstack)
 ```
-<img width="268" height="248" alt="image" src="https://github.com/user-attachments/assets/010e3b91-c04a-456c-9d50-f60f02c3bef9" />   
+<img width="268" height="248" alt="image" src="https://github.com/user-attachments/assets/010e3b91-c04a-456c-9d50-f60f02c3bef9" />    
 
 <img width="470" height="443" alt="image" src="https://github.com/user-attachments/assets/2e6cdcb6-5892-4bb3-93e8-22a8932cd427" />   
 
