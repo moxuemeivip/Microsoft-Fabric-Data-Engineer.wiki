@@ -294,6 +294,23 @@ FROM emp_salary;
 
 **说明**：默认窗口范围是“从分组第一行到当前行”，因此每行的`LAST_VALUE`是截至当前行的最后一位员工（随行数增加而变化）。
 
+ROWS or RANGE clause: Defines the window frame within the partition. You must explicitly define the frame to get the true last value, since the default frame ends at the current row. Use ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING to include all rows in the partition  
+```SQL
+-- 查询每个部门中，最后一位员工姓名（按薪资降序）
+SELECT 
+    dept_id,
+    emp_name,
+    salary,
+    LAST_VALUE(emp_name) OVER (
+        PARTITION BY dept_id 
+        ORDER BY salary DESC 
+        ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING
+    ) AS last_emp
+FROM emp_salary;
+```
+**结果**：  
+<img width="248" height="135" alt="image" src="https://github.com/user-attachments/assets/26dfb072-775d-4887-ba25-e8ffbec39327" /><br>
+
 
 #### 总结
 这些窗口函数的核心价值是：**在保留原始数据行的同时，对“分组内的相关行”进行计算**，无需通过复杂的子查询或连接。实际使用时，可根据需求组合`PARTITION BY`（分组）、`ORDER BY`（排序）和窗口范围（`ROWS/RANGE`），灵活解决排名、对比、聚合等问题。
