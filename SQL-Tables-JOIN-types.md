@@ -461,9 +461,6 @@ Look for:
 - Avoid functions on indexed columns in `WHERE` (e.g., `WHERE YEAR(date) = 2025`).
 - Use `WITH` (CTEs) to simplify and optimize complex queries.
 
----
-
-Would you like to share a specific slow query or schema? I can help analyze and suggest targeted improvements.
 
 
 
