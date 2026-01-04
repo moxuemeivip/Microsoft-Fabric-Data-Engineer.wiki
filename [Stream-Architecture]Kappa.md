@@ -13,7 +13,7 @@
 * 实时指标 / 告警
 * 行为事件分析  
 
-# 二、Azure 原生 Kappa（IoT 场景典型） ⭐⭐⭐⭐⭐
+# 二、Azure 原生 Kappa（IoT 场景典型）  
 
 ## 1️⃣ 典型技术栈
 
@@ -188,7 +188,7 @@ BI / Alert
 
 ## 4️⃣ 注意点
 
-❌ Snowflake ≠ Stream Processor
+❌ Snowflake ≠ Stream Processor  
 ✅ Snowflake = **实时分析终点**
 
 ---
