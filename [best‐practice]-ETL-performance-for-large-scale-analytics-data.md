@@ -56,6 +56,15 @@ Here's a structured summary of the ETL Performance(for large-scale data environm
 - Enables Catalyst Optimizer to identify pruning opportunities
 - Critical for both static (known values) and dynamic (runtime-determined) pruning
 
+| Step | Phase | What Happens |
+| :--- | :--- | :--- |
+| 1 | Lazy Build | You write `df.filter("date = '2023-01-01").count()`. Spark creates a Logical Plan with a `Relation` (source) and a `Filter` node. *No data is read yet.* |
+| 2 | Optimization | The Catalyst Optimizer analyzes the plan. It sees the `Filter` uses the partition column `date`. |
+| 3 | Pruning | The optimizer executes the Partition Pruning rule. It modifies the plan to pass the filter `date='2023-01-01'` directly to the file system. |
+| 4 | Physical Execution | Spark now starts the "Action" phase. It only lists and reads files from the directory `date=2023-01-01/`. |
+
+
+
 ### Z-Ordering/Clustering
 - Occurs during Execution Phase (not lazy planning)
 - Computes Z-Values by interleaving bits from multiple columns
