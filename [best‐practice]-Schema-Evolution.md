@@ -46,8 +46,7 @@ Summary of the Improvement
 To leverage **Microsoft Fabric's native capabilities** to create a system where:
 
 1.  **Data Quality is Measured Automatically:** Every time data lands in the Lakehouse, a quality score is generated. If the quality score drops (e.g., too many rows violate constraints), an alert is sent immediately.
-2.  **Schema Changes are Tracked like Version Control:** Instead of the pipeline failing when a source changes, the system logs the change (evolution) and either adapts automatically or flags it for review *before* it breaks the final dataset. This provides the "earlier detection" mentioned in your reference answer.
-
+2.  **Schema Changes are Tracked like Version Control:** Instead of the pipeline failing when a source changes, the system logs the change (evolution) and either adapts automatically or flags it for review *before* it breaks the final dataset.
 ---
 Based on the industry best practices, managing schema changes in the **Silver layer** (the refined, reliable layer) requires a balance between automation and control. The Silver layer acts as the "single source of truth" for downstream consumption, so handling changes here is critical for historical data consistency.
 
